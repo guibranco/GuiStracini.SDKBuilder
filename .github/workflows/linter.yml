@@ -9,4 +9,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: CSharpier Linter
-        uses: guibranco/github-csharpier-linter-action@684c5803a3d4a2b41bf381a9fe6ecb269889118d # v1.0.28
+        uses: guibranco/github-csharpier-linter-action@fa76d40c37f4fd05cb31244481ca1969f78e559a # v1.1.2
